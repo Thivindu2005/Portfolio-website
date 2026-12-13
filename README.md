@@ -4,7 +4,7 @@ A responsive personal portfolio website that showcases my projects, skills and l
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-1572B8?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square)
 
-**Live demo:** [https://thivindu2005.github.io/portfolio-website/](https://thivindu2005.github.io/portfolio-website/)
+**Live demo:** [https://thivindu2005.github.io/portfolio-website/](https://thivindu2005.github.io/Portfolio-website/)
 
 ## Screenshots
 
