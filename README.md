@@ -112,7 +112,7 @@ portfolio-website/
 **Thivindu Thenuja**: software engineering student at ICET, Sri Lanka.
 
 - GitHub: [@Thivindu2005](https://github.com/Thivindu2005)
-- LinkedIn: (www.linkedin.com/in/thivi-dev)
+- LinkedIn: www.linkedin.com/in/thivi-dev
 
 ---
 
